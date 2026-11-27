@@ -14,7 +14,7 @@
     <section class="who-we-are">
       <div class="who-images">
         <img src="/assets/img/10122026/IMG_5783.webp" alt="BEYCO Platform" class="who-img-main" loading="lazy" width="800" height="530">
-        <img src="/assets/img/coffee1.jpg" alt="Coffee farming" class="who-img-accent" loading="lazy" width="1080" height="449">
+        <img src="/assets/img/10122026/IMG_4807_training.webp" alt="Coffee farming" class="who-img-accent" loading="lazy" width="1080" height="449">
       </div>
       <div>
         <span class="section-label">What is BEYCO</span>

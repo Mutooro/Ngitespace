@@ -15,7 +15,7 @@
       <div class="services-intro-img">
         <img src="/assets/img/image_4.jpg" alt="Coffee drying on a Ngite Space model farm" width="1000" height="480" loading="lazy">
         <div class="services-intro-badge">
-          <strong>11</strong>
+          <strong>16</strong>
           <span>Core Services</span>
         </div>
       </div>
@@ -123,7 +123,7 @@ const filters = [
   { id: 'all', label: 'All Services' },
   { id: 'sourcing', label: 'Sourcing & Trade' },
   { id: 'compliance', label: 'Compliance' },
-  { id: 'training', label: 'Training' },
+  { id: 'training', label: 'Ngitespace Trainings' },
   { id: 'climate', label: 'Climate Action' }
 ]
 
@@ -136,9 +136,14 @@ const services = [
   { num: 6, category: 'compliance', icon: 'fas fa-map-location-dot', title: 'Farm Data Management', description: 'Advanced data management solutions for farms to ensure full EUDR compliance and data-driven supply chain transparency.' },
   { num: 7, category: 'compliance', icon: 'fas fa-tree', title: 'Deforestation Risk Analysis', description: 'Scientific analysis of deforestation risks to help companies maintain ethical supply chains and protect critical forest ecosystems.' },
   { num: 8, category: 'compliance', icon: 'fas fa-earth-africa', title: 'GIS Services', description: 'Geographic Information System services for precise farm mapping, land-use monitoring, and spatial analysis to support traceability.' },
-  { num: 9, category: 'climate', icon: 'fas fa-bullhorn', title: 'Climate Advocacy', description: 'Climate change education, public campaigns, and policy advocacy to drive systemic change and environmental resilience.' },
-  { num: 10, category: 'training', icon: 'fas fa-wheat-awn', title: 'Food Security Training', description: 'Food security and post-harvest loss management trainings to help farming communities build resilience and reduce waste.' },
-  { num: 11, category: 'climate', icon: 'fas fa-microscope', title: 'Climate Research', description: 'Climate-focused research generating evidence-based insights to inform sustainable practices across agricultural value chains.' }
+  { num: 9, category: 'training', icon: 'fas fa-mug-hot', title: 'Coffee QC/QA Training', description: 'Quality control and assurance training for cocoa and coffee value chains, ensuring products meet international standards.' },
+  { num: 10, category: 'training', icon: 'fas fa-chart-line', title: 'Coffee Trade Dynamics', description: 'Comprehensive training on coffee trade dynamics and marketing, helping stakeholders navigate market trends and maximize value.' },
+  { num: 11, category: 'training', icon: 'fas fa-coffee', title: 'Barista Skills Training', description: 'Professional barista and coffee brewing skills training programs for aspiring coffee professionals.' },
+  { num: 12, category: 'training', icon: 'fas fa-wheat-awn', title: 'Food Security Training', description: 'Food security and post-harvest loss management trainings to help farming communities build resilience and reduce waste.' },
+  { num: 13, category: 'climate', icon: 'fas fa-bullhorn', title: 'Climate Advocacy', description: 'Climate change education, public campaigns, and policy advocacy to drive systemic change and environmental resilience.' },
+  { num: 14, category: 'climate', icon: 'fas fa-seedling', title: 'Regenerative Agriculture', description: 'Promoting regenerative agricultural practices that restore soil health, increase biodiversity, and build climate resilience.' },
+  { num: 15, category: 'climate', icon: 'fas fa-leaf', title: 'Biochar Promotion', description: 'Biochar production and promotion for soil health improvement and carbon sequestration in agricultural systems.' },
+  { num: 16, category: 'climate', icon: 'fas fa-microscope', title: 'Climate Research', description: 'Climate-focused research generating evidence-based insights to inform sustainable practices across agricultural value chains.' }
 ]
 
 const filteredServices = computed(() => {
@@ -158,7 +163,7 @@ watch(() => route.query.category, applyCategory)
 const formatNum = (n) => n < 10 ? `0${n}` : n
 
 const products = [
-  { image: '/assets/img/cocoa2.jpeg', tag: 'Agribusiness', title: 'Coffee & Cocoa Trading', description: 'We grow and process coffee and cocoa from our farms, buy from smallholder farmers in communities across Uganda. Our products are responsibly sourced and geared to be exemplary in the agribusiness-climate change relationship.' },
+  { image: '/assets/img/10122026/IMG_NgiteCoffee.webp', tag: 'Premium Product', title: 'Ngite Coffee', description: 'Our flagship product — premium Ugandan coffee sustainably grown, carefully processed, and ethically distributed. We produce, package, and distribute Ngite Coffee with full traceability from farm to cup, supporting local farming communities while delivering exceptional quality to international markets.' },
   { image: '/assets/img/biochar.webp', tag: 'Innovation', title: 'Biochar & Green Charcoal', description: 'We produce biochar from solid organic waste, used as a soil feed and fertilizer. Biochar improves soil health and fertility, with potential in sequestering and capturing carbon from the atmosphere.' }
 ]
 

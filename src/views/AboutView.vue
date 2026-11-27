@@ -13,7 +13,7 @@
     <!-- WHO WE ARE -->
     <section class="who-we-are">
       <div class="who-images">
-        <img src="/assets/img/New_Images/gettyimages-518782849-612x612.jpg" alt="Ngite Space coffee farming" class="who-img-main" loading="lazy" width="612" height="459">
+        <img src="/assets/img/10122026/IMG_NgiteCoffee.webp" alt="Ngite Space coffee farming" class="who-img-main" loading="lazy" width="612" height="459">
       </div>
       <div>
         <span class="section-label">Our Story</span>

@@ -150,7 +150,7 @@ const projects = [
   {
     numText: 'Two',
     tag: 'Food Security',
-    image: '/assets/img/New_Images/gettyimages-518782849-612x612.jpg',
+    image: '/assets/img/10122026/IMG_4807_training.webp',
     title: 'Food Security for Coffee',
     titleAccent: 'Communities',
     paragraphs: [
@@ -174,7 +174,7 @@ const projects = [
   {
     numText: 'Four',
     tag: 'Waste Management',
-    image: '/assets/img/climate-change/event_card_img_1.jpg',
+    image: '/assets/img/10122026/IMG_4807_training.webp',
     title: 'Responsible',
     titleAccent: 'Waste',
     paragraphs: [

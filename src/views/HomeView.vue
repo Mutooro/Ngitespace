@@ -4,7 +4,7 @@
     <section class="hero" id="hero">
       <div class="hero-bg active" role="img"
         aria-label="Coffee and cocoa farming in Uganda"
-        :style="{ backgroundImage: 'url(/assets/img/img_5783.webp)' }"></div>
+        :style="{ backgroundImage: 'url(/assets/img/10122026/IMG_4782_bg.webp)' }"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <div class="hero-badge">Uganda · Coffee & Cocoa Value Chains</div>
@@ -102,6 +102,38 @@
       </div>
       <div class="services-more">
         <router-link to="/services" class="btn-primary">View All Services <i class="fas fa-arrow-right"></i></router-link>
+      </div>
+    </section>
+
+    <!-- NGITE COFFEE SHOWCASE -->
+    <section class="coffee-showcase">
+      <div class="coffee-showcase-header">
+        <span class="section-label">Our Product</span>
+        <h2 class="section-title">Introducing <em>Ngite Coffee</em></h2>
+        <p>Premium Ugandan coffee, sustainably grown, carefully processed, and ethically distributed.</p>
+      </div>
+      <div class="coffee-showcase-content">
+        <div class="coffee-image">
+          <img src="/assets/img/10122026/IMG_NgiteCoffee.webp" alt="Ngite Coffee product showcase" loading="lazy">
+        </div>
+        <div class="coffee-details">
+          <div class="coffee-badge">
+            <i class="fas fa-leaf"></i>
+            <span>100% Sustainable</span>
+          </div>
+          <h3>Premium Coffee from Uganda's Finest Farms</h3>
+          <p class="coffee-description">Ngite Coffee represents our commitment to quality and sustainability. We grow, process, package, and distribute premium coffee that meets international standards while supporting local farming communities.</p>
+          <ul class="coffee-features">
+            <li><i class="fas fa-check-circle"></i> Sourced from verified Ugandan farmer groups</li>
+            <li><i class="fas fa-check-circle"></i> Quality-controlled processing and packaging</li>
+            <li><i class="fas fa-check-circle"></i> Full traceability from farm to cup</li>
+            <li><i class="fas fa-check-circle"></i> Climate-resilient farming practices</li>
+          </ul>
+          <div class="coffee-cta">
+            <router-link to="/services#products" class="btn-primary">Learn More <i class="fas fa-arrow-right"></i></router-link>
+            <router-link to="/contact" class="btn-outline">Order Now</router-link>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -324,19 +356,49 @@ const serviceGroups = [
     ]
   },
   {
-    label: 'Training & Climate Action',
-    desc: 'Building resilient farming communities and advocating for systemic change.',
+    label: 'Ngitespace Trainings',
+    desc: 'Professional training programs for coffee and cocoa value chains.',
     services: [
       {
-        icon: 'fas fa-wheat-awn',
-        title: 'Food Security Training',
-        shortDesc: 'Resilience building through post-harvest loss management and training.',
+        icon: 'fas fa-mug-hot',
+        title: 'Coffee QC/QA Training',
+        shortDesc: 'Quality control and assurance training for cocoa and coffee value chains.',
         link: '/services?category=training'
       },
+      {
+        icon: 'fas fa-chart-line',
+        title: 'Coffee Trade Dynamics',
+        shortDesc: 'Coffee trade dynamics and marketing expertise for stakeholders.',
+        link: '/services?category=training'
+      },
+      {
+        icon: 'fas fa-coffee',
+        title: 'Barista Skills',
+        shortDesc: 'Barista and coffee brewing skills training programs.',
+        link: '/services?category=training'
+      }
+    ]
+  },
+  {
+    label: 'Climate Action',
+    desc: 'Building resilient farming communities and advocating for systemic change.',
+    services: [
       {
         icon: 'fas fa-bullhorn',
         title: 'Climate Advocacy',
         shortDesc: 'Policy advocacy and public campaigns to drive systemic environmental change.',
+        link: '/services?category=climate'
+      },
+      {
+        icon: 'fas fa-seedling',
+        title: 'Regenerative Agriculture',
+        shortDesc: 'Promoting regenerative agricultural practices for sustainable farming.',
+        link: '/services?category=climate'
+      },
+      {
+        icon: 'fas fa-leaf',
+        title: 'Biochar Promotion',
+        shortDesc: 'Biochar production and promotion for soil health and carbon sequestration.',
         link: '/services?category=climate'
       }
     ]
@@ -345,7 +407,7 @@ const serviceGroups = [
 
 const projects = [
   // { image: '/assets/img/audit.JPG', tag: 'Climate', title: 'Ngite Climate Auditorium for Coffee & Cocoa Stakeholders' },
-  { image: '/assets/img/New_Images/gettyimages-518782849-612x612.jpg', tag: 'Food Security', title: 'Food Security for Coffee & Cocoa Growing Communities' },
+  { image: '/assets/img/10122026/IMG_5783.webp', tag: 'Food Security', title: 'Food Security for Coffee & Cocoa Growing Communities' },
   { image: '/assets/img/women.jpeg', tag: 'Gender & Climate', title: 'Women for Climate Action' },
   { image: '/assets/img/climate-change/event_card_img_1.jpg', tag: 'Environment', title: 'Responsible Waste Disposal' }
 ]
