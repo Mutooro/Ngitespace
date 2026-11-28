@@ -4,7 +4,7 @@
     <section class="hero" id="hero">
       <div class="hero-bg active" role="img"
         aria-label="Coffee and cocoa farming in Uganda"
-        :style="{ backgroundImage: 'url(/assets/img/10122026/IMG_4782_bg.webp)' }"></div>
+        :style="{ backgroundImage: 'url(/assets/img/10122026/IMG_5783.webp)' }"></div>
       <div class="hero-overlay"></div>
       <div class="hero-content">
         <div class="hero-badge">Uganda · Coffee & Cocoa Value Chains</div>
@@ -361,7 +361,7 @@ const serviceGroups = [
     services: [
       {
         icon: 'fas fa-mug-hot',
-        title: 'Coffee QC/QA Training',
+        title: 'Coffee & Cocoa QC/QA Training',
         shortDesc: 'Quality control and assurance training for cocoa and coffee value chains.',
         link: '/services?category=training'
       },

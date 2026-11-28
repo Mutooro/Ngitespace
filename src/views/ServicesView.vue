@@ -13,7 +13,7 @@
     <!-- SERVICES INTRO -->
     <section class="services-intro">
       <div class="services-intro-img">
-        <img src="/assets/img/image_4.jpg" alt="Coffee drying on a Ngite Space model farm" width="1000" height="480" loading="lazy">
+        <img src="/assets/img/10122026/IMG_Ngite_Plant.webp" alt="Coffee drying on a Ngite Space model farm" width="1000" height="480" loading="lazy">
         <div class="services-intro-badge">
           <strong>16</strong>
           <span>Core Services</span>

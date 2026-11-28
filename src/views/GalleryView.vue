@@ -67,40 +67,36 @@ import VueEasyLightbox from 'vue-easy-lightbox'
 
 const galleryImages = ref([
   {
-    src: '/assets/img/New_Images/gettyimages-518782849-612x612.jpg',
-    alt: 'Coffee farming in Uganda'
+    src: '/assets/img/10122026/IMG_3906.webp',
+    alt: 'Food Security project for coffee and cocoa growing communities'
   },
   {
-    src: '/assets/img/New_Images/gettyimages-518782849-612x612.jpg',
-    alt: 'Cocoa plantation'
+    src: '/assets/img/10122026/IMG_4782_bg.webp',
+    alt: 'Coffee and cocoa farming landscape in Uganda'
   },
   {
-    src: '/assets/img/New_Images/test_1.JPG',
-    alt: 'Farmers at work'
+    src: '/assets/img/10122026/IMG_4807_training.webp',
+    alt: 'Training session for coffee and cocoa farmers'
   },
   {
-    src: '/assets/img/New_Images/test_1.JPG',
-    alt: 'Coffee harvesting'
+    src: '/assets/img/10122026/IMG_5719.webp',
+    alt: 'Coffee processing and quality control'
   },
   {
-    src: '/assets/img/New_Images/image_2.jpg',
-    alt: 'Climate project'
+    src: '/assets/img/10122026/IMG_5783.webp',
+    alt: 'Coffee farm in Uganda\'s fertile soil'
   },
   {
-    src: '/assets/img/New_Images/image_2.jpg',
-    alt: 'Environmental action'
+    src: '/assets/img/10122026/IMG_5818.webp',
+    alt: 'Cocoa harvest from sustainable farming'
   },
   {
-    src: '/assets/img/New_Images/image_2.jpg',
-    alt: 'Natural landscape'
+    src: '/assets/img/10122026/IMG_NgiteCoffee.webp',
+    alt: 'Ngite Coffee premium product showcase'
   },
   {
-    src: '/assets/img/New_Images/image_2.jpg',
-    alt: 'Forest conservation'
-  },
-  {
-    src: '/assets/img/New_Images/image_2.jpg',
-    alt: 'Community event'
+    src: '/assets/img/10122026/IMG_Ngite_Plant.webp',
+    alt: 'Sustainable agriculture and climate-resilient crops'
   }
 ])
 
