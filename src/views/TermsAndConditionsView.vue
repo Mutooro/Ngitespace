@@ -64,7 +64,19 @@
         <h2>12. Contact Information</h2>
         <p>If you have any questions about these Terms and Conditions, please contact us:</p>
         <div class="contact-info">
-          <p><strong>Email:</strong> info@ngitespace.com</p>
+          <p><strong>Email:</strong>
+            <a
+              v-if="!emailObfuscation.isRevealed"
+              href="#"
+              @click.prevent="emailObfuscation.revealEmail"
+              role="button"
+              aria-label="Reveal email address"
+              tabindex="0"
+              @keydown.enter="emailObfuscation.revealEmail">{{ emailObfuscation.displayText }}</a>
+            <a
+              v-else
+              :href="emailObfuscation.mailtoLink">{{ emailObfuscation.displayEmail }}</a>
+          </p>
           <p><strong>Phone:</strong> +256 763 965 806</p>
           <p><strong>Address:</strong> P.O Box 188312, Kampala, Uganda</p>
         </div>
@@ -75,6 +87,9 @@
 
 <script setup>
 import Breadcrumbs from '../components/Breadcrumbs.vue'
+import { useEmailObfuscation } from '../composables/useEmailObfuscation'
+
+const emailObfuscation = useEmailObfuscation('info@ngitespace.com')
 </script>
 
 <style scoped>

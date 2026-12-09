@@ -43,8 +43,19 @@
           <div class="contact-item"><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+256763965806">+256 763 965 806</a></div>
           <div class="contact-item"><i class="fas fa-phone" aria-hidden="true"></i><a href="tel:+256393002153">+256 393 002 153</a></div>
          
-          <div class="contact-item"><i class="fas fa-envelope" aria-hidden="true"></i><a
-              href="mailto:info@ngitespace.com">info@ngitespace.com</a></div>
+          <div class="contact-item"><i class="fas fa-envelope" aria-hidden="true"></i>
+            <a
+              v-if="!emailObfuscation.isRevealed"
+              href="#"
+              @click.prevent="emailObfuscation.revealEmail"
+              role="button"
+              aria-label="Reveal email address"
+              tabindex="0"
+              @keydown.enter="emailObfuscation.revealEmail">{{ emailObfuscation.displayText }}</a>
+            <a
+              v-else
+              :href="emailObfuscation.mailtoLink">{{ emailObfuscation.displayEmail }}</a>
+          </div>
         </div>
       </div>
     </div>
@@ -62,8 +73,10 @@
 
 <script setup>
 import { computed } from 'vue'
+import { useEmailObfuscation } from '../composables/useEmailObfuscation'
 
 const currentYear = computed(() => new Date().getFullYear())
+const emailObfuscation = useEmailObfuscation('info@ngitespace.com')
 </script>
 
 <style scoped>

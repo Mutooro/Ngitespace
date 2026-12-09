@@ -16,7 +16,20 @@
       <div v-for="card in contactCards" :key="card.title" class="contact-card">
         <div class="contact-card-icon" aria-hidden="true"><i :class="card.icon"></i></div>
         <h3>{{ card.title }}</h3>
-        <p v-html="card.content"></p>
+        <p v-if="card.content === 'email-card'">
+          <a
+            v-if="!emailObfuscation.isRevealed"
+            href="#"
+            @click.prevent="emailObfuscation.revealEmail"
+            role="button"
+            aria-label="Reveal email address"
+            tabindex="0"
+            @keydown.enter="emailObfuscation.revealEmail">{{ emailObfuscation.displayText }}</a>
+          <a
+            v-else
+            :href="emailObfuscation.mailtoLink">{{ emailObfuscation.displayEmail }}</a>
+        </p>
+        <p v-else v-html="card.content"></p>
       </div>
     </section>
 
@@ -102,7 +115,19 @@
             </li>
             <li>
               <i class="fas fa-envelope" aria-hidden="true"></i>
-              <div><a href="mailto:info@ngitespace.com">info@ngitespace.com</a></div>
+              <div>
+                <a
+                  v-if="!emailObfuscation.isRevealed"
+                  href="#"
+                  @click.prevent="emailObfuscation.revealEmail"
+                  role="button"
+                  aria-label="Reveal email address"
+                  tabindex="0"
+                  @keydown.enter="emailObfuscation.revealEmail">{{ emailObfuscation.displayText }}</a>
+                <a
+                  v-else
+                  :href="emailObfuscation.mailtoLink">{{ emailObfuscation.displayEmail }}</a>
+              </div>
             </li>
           </ul>
           <div class="sidebar-social">
@@ -152,12 +177,15 @@
 <script setup>
 import Breadcrumbs from '../components/Breadcrumbs.vue'
 import { reactive, ref } from 'vue'
+import { useEmailObfuscation } from '../composables/useEmailObfuscation'
+
+const emailObfuscation = useEmailObfuscation('info@ngitespace.com')
 
 const contactCards = [
   { icon: 'fas fa-map-marker-alt', title: 'Office Location', content: 'Mutungo, Nakawa Division<br>P.O Box 188312, Kampala, Uganda' },
-  { icon: 'fas fa-envelope', title: 'Email Address', content: '<a href="mailto:info@ngitespace.com">info@ngitespace.com</a>' },
+  { icon: 'fas fa-envelope', title: 'Email Address', content: 'email-card' },
   { icon: 'fas fa-phone', title: 'Phone Number', content: '<a href="tel:+256763965806">+256 763 965 806</a>' },
- 
+
 ]
 
 const whyReachOut = [

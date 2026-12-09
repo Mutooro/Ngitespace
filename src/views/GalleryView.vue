@@ -75,8 +75,24 @@ const galleryImages = ref([
     alt: 'Coffee and cocoa farming landscape in Uganda'
   },
   {
+    src: '/assets/img/10122026/IMG_6345_group_01.webp',
+    alt: 'Farmer group meeting for coffee and cocoa producers'
+  },
+  {
     src: '/assets/img/10122026/IMG_4807_training.webp',
     alt: 'Training session for coffee and cocoa farmers'
+  },
+  {
+    src: '/assets/img/10122026/IMG_6347_training_01.webp',
+    alt: 'Hands-on training for coffee and cocoa farmers'
+  },
+  {
+    src: '/assets/img/10122026/training_02.webp',
+    alt: 'Coffee value chain training session'
+  },
+  {
+    src: '/assets/img/10122026/training_03.webp',
+    alt: 'Sustainable farming training with farmers'
   },
   {
     src: '/assets/img/10122026/IMG_5719.webp',

@@ -138,7 +138,7 @@ const projects = [
   {
     numText: 'One',
     tag: 'Climate Education',
-    image: '/assets/img/audit.JPG',
+    image: '/assets/img/10122026/IMG_4807_training.webp',
     title: 'Ngite Climate',
     titleAccent: 'Auditorium',
     paragraphs: [
@@ -162,7 +162,7 @@ const projects = [
   {
     numText: 'Three',
     tag: 'Gender & Climate',
-    image: '/assets/img/women.jpeg',
+    image: '/assets/img/10122026/IMG_4782_bg.webp',
     title: 'Women for',
     titleAccent: 'Climate',
     paragraphs: [

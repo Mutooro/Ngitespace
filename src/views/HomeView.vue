@@ -137,25 +137,18 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="projects">
-      <div class="projects-header">
-        <div>
-          <span class="section-label">What We're Doing</span>
-          <h2 class="section-title">Company <em>Projects</em></h2>
-        </div>
-        <router-link to="/projects" class="btn-primary">View All Projects <i class="fas fa-arrow-right"></i></router-link>
+    <!-- TRAINING & COMMUNITY -->
+    <section class="training-section">
+      <div class="training-header">
+        <span class="section-label">Training & Community</span>
+        <h2 class="section-title">Learning That <em>Lasts</em></h2>
+        <p class="section-desc">See Ngite Space trainings and farmer group sessions in action across Uganda's coffee and cocoa value chains.</p>
       </div>
-      <div class="projects-grid">
-        <article v-for="project in projects" :key="project.title" class="project-card">
-          <img :src="project.image" :alt="project.title" loading="lazy">
-          <div class="project-overlay">
-            <span class="project-tag">{{ project.tag }}</span>
-            <h3>{{ project.title }}</h3>
-            <router-link to="/projects" class="project-cta">See Details <i class="fas fa-arrow-right"
-                aria-hidden="true"></i></router-link>
-          </div>
-        </article>
+      <div class="training-grid">
+        <figure v-for="item in trainingHighlights" :key="item.src" class="training-item">
+          <img :src="item.src" :alt="item.alt" loading="lazy">
+          <figcaption>{{ item.caption }}</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -319,66 +312,73 @@ const paths = [
 ]
 
 const serviceGroups = [
-  {
+ {
+    label: 'Ngitespace Trainings',
+    desc: 'Professional training programs for coffee and cocoa value chains.',
+    services: [
+      {
+        icon: 'fas fa-mug-hot',
+        title: 'Coffee & Cocoa Quality Control/Quality Assurance Training',
+       // shortDesc: 'Quality control and assurance training for cocoa and coffee value chains.',
+        link: '/services?category=training'
+      },
+        {
+        icon: 'fas fa-mug-hot',
+        title: 'Coffee Roasting and value addition training programs',
+       // shortDesc: 'Quality control and assurance training for cocoa and coffee value chains.',
+        link: '/services?category=training'
+      },
+      {
+        icon: 'fas fa-chart-line',
+        title: 'Coffee Trade Dynamics',
+      //  shortDesc: 'Coffee trade dynamics and marketing expertise for stakeholders.',
+        link: '/services?category=training'
+      },
+      {
+        icon: 'fas fa-coffee',
+        title: 'Barista Skills',
+        //shortDesc: 'Barista and coffee brewing skills training programs.',
+        link: '/services?category=training'
+      }
+    ]
+  },
+{
     label: 'Sourcing & Trade',
     desc: 'Connecting responsible buyers with verified Ugandan producers.',
     services: [
       {
         icon: 'fas fa-handshake',
         title: 'Buyer Representation',
-        shortDesc: 'Sustainable sourcing representation for international coffee and cocoa buyers.',
+      //  shortDesc: 'Sustainable sourcing representation for international coffee and cocoa buyers.',
         link: '/services?category=sourcing'
       },
       {
         icon: 'fas fa-clipboard-check',
-        title: 'Quality Assurance',
-        shortDesc: 'Third party quality assurance ensuring international standards for export products.',
+        title: 'Third Party Quality Assurance',
+    //    shortDesc: 'Third party quality assurance ensuring international standards for export products.',
         link: '/services?category=sourcing'
       }
     ]
   },
   {
-    label: 'EUDR & Compliance',
+    label: 'EUDR Compliance',
     desc: 'Documentation, mapping and risk tools for deforestation-free supply chains.',
     services: [
       {
         icon: 'fas fa-file-shield',
         title: 'EUDR Due Diligence',
-        shortDesc: 'Full support for EU Deforestation Regulation documentation and risk assessment.',
+     //   shortDesc: 'Full support for EU Deforestation Regulation documentation and risk assessment.',
         link: '/eudr'
       },
       {
         icon: 'fas fa-earth-africa',
         title: 'GIS Services',
-        shortDesc: 'Geospatial mapping for farm delineation and land-use monitoring.',
+     //   shortDesc: 'Geospatial mapping for farm delineation and land-use monitoring.',
         link: '/services?category=compliance'
       }
     ]
   },
-  {
-    label: 'Ngitespace Trainings',
-    desc: 'Professional training programs for coffee and cocoa value chains.',
-    services: [
-      {
-        icon: 'fas fa-mug-hot',
-        title: 'Coffee & Cocoa QC/QA Training',
-        shortDesc: 'Quality control and assurance training for cocoa and coffee value chains.',
-        link: '/services?category=training'
-      },
-      {
-        icon: 'fas fa-chart-line',
-        title: 'Coffee Trade Dynamics',
-        shortDesc: 'Coffee trade dynamics and marketing expertise for stakeholders.',
-        link: '/services?category=training'
-      },
-      {
-        icon: 'fas fa-coffee',
-        title: 'Barista Skills',
-        shortDesc: 'Barista and coffee brewing skills training programs.',
-        link: '/services?category=training'
-      }
-    ]
-  },
+
   {
     label: 'Climate Action',
     desc: 'Building resilient farming communities and advocating for systemic change.',
@@ -386,30 +386,46 @@ const serviceGroups = [
       {
         icon: 'fas fa-bullhorn',
         title: 'Climate Advocacy',
-        shortDesc: 'Policy advocacy and public campaigns to drive systemic environmental change.',
+     //   shortDesc: 'Policy advocacy and public campaigns to drive systemic environmental change.',
         link: '/services?category=climate'
       },
       {
         icon: 'fas fa-seedling',
         title: 'Regenerative Agriculture',
-        shortDesc: 'Promoting regenerative agricultural practices for sustainable farming.',
+      //  shortDesc: 'Promoting regenerative agricultural practices for sustainable farming.',
         link: '/services?category=climate'
       },
       {
         icon: 'fas fa-leaf',
         title: 'Biochar Promotion',
-        shortDesc: 'Biochar production and promotion for soil health and carbon sequestration.',
+        //shortDesc: 'Biochar production and promotion for soil health and carbon sequestration.',
         link: '/services?category=climate'
       }
     ]
   }
 ]
 
-const projects = [
-  // { image: '/assets/img/audit.JPG', tag: 'Climate', title: 'Ngite Climate Auditorium for Coffee & Cocoa Stakeholders' },
-  { image: '/assets/img/10122026/IMG_5783.webp', tag: 'Food Security', title: 'Food Security for Coffee & Cocoa Growing Communities' },
-  { image: '/assets/img/women.jpeg', tag: 'Gender & Climate', title: 'Women for Climate Action' },
-  { image: '/assets/img/climate-change/event_card_img_1.jpg', tag: 'Environment', title: 'Responsible Waste Disposal' }
+const trainingHighlights = [
+  {
+    src: '/assets/img/10122026/IMG_6345_group_01.webp',
+    alt: 'Farmer group meeting for coffee and cocoa producers',
+    caption: 'Farmer group meeting'
+  },
+  {
+    src: '/assets/img/10122026/IMG_6347_training_01.webp',
+    alt: 'Hands-on training for coffee and cocoa farmers',
+    caption: 'Hands-on value chain training'
+  },
+  {
+    src: '/assets/img/10122026/training_02.webp',
+    alt: 'Coffee value chain training session',
+    caption: 'Coffee processing training'
+  },
+  {
+    src: '/assets/img/10122026/training_03.webp',
+    alt: 'Sustainable farming training with farmers',
+    caption: 'Sustainable farming training'
+  }
 ]
 
 const openFaq = ref(0)
@@ -461,5 +477,87 @@ const news = [
 </script>
 
 <style scoped>
-/* Scoped styles are handled by main.css for now */
+.training-section {
+  padding: 100px 80px;
+  background: var(--offwhite);
+}
+
+.training-header {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.training-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.training-item {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--forest);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.training-item img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.training-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1);
+}
+
+.training-item:hover img {
+  transform: scale(1.05);
+}
+
+.training-item figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 56px 20px 18px;
+  background: linear-gradient(to top, rgba(26, 61, 43, 0.92) 0%, rgba(26, 61, 43, 0) 100%);
+  color: #fff;
+  font-family: var(--heading-font);
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+@media (max-width: 1024px) {
+  .training-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .training-section {
+    padding: 60px 24px;
+  }
+
+  .training-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .training-item figcaption {
+    font-size: 1rem;
+    padding: 48px 18px 16px;
+  }
+}
 </style>

@@ -14,6 +14,7 @@
     <section class="who-we-are">
       <div class="who-images">
         <img src="/assets/img/10122026/IMG_NgiteCoffee.webp" alt="Ngite Space coffee farming" class="who-img-main" loading="lazy" width="612" height="459">
+        <img src="/assets/img/10122026/IMG_6345_group_01.webp" alt="Farmer group meeting for coffee and cocoa producers" class="who-img-accent" loading="lazy" width="1080" height="743">
       </div>
       <div>
         <span class="section-label">Our Story</span>

@@ -176,7 +176,3 @@ const reasons = [
   { icon: 'fas fa-lightbulb', title: 'Innovation Driven', description: 'From biochar production to carbon accounting, we leverage innovative solutions for sustainable agriculture.' }
 ]
 </script>
-
-<style scoped>
-/* All styles are defined globally in main.css */
-</style>

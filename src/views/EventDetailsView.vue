@@ -29,7 +29,21 @@
           </div>
 
           <h3><i class="fas fa-pen-to-square"></i> Registration Information:</h3>
-          <p v-html="event.registrationInfo"></p>
+          <p>{{ event.registrationInfo }}</p>
+          <p>
+            <a
+              v-if="!emailObfuscation.isRevealed"
+              href="#"
+              @click.prevent="emailObfuscation.revealEmail"
+              role="button"
+              aria-label="Reveal email address"
+              tabindex="0"
+              @keydown.enter="emailObfuscation.revealEmail">{{ emailObfuscation.displayText }}</a>
+            <a
+              v-else
+              :href="emailObfuscation.mailtoLink">{{ emailObfuscation.displayEmail }}</a>
+            or fill out the form on the right.
+          </p>
 
           <h3>{{ event.closing }}</h3>
         </article>
@@ -121,6 +135,9 @@
 import Breadcrumbs from '../components/Breadcrumbs.vue'
 import { ref } from 'vue'
 import { SITE_URL } from '../seo'
+import { useEmailObfuscation } from '../composables/useEmailObfuscation'
+
+const emailObfuscation = useEmailObfuscation('info@ngitespace.com')
 
 const pageUrl = `${SITE_URL}/event-details`
 const shareLinks = [
@@ -180,7 +197,7 @@ const event = {
       description: 'A closing ceremony acknowledging participants, highlighting key takeaways, and inspiring a collective commitment to the ongoing journey of education.'
     }
   ],
-  registrationInfo: 'Registration is free. To secure your spot, please <a href="mailto:info@ngitespace.com">contact us</a> or fill out the form on the right.',
+  registrationInfo: 'Registration is free. To secure your spot, please',
   closing: 'Join us at Learning Lighthouse Symposium for an inspiring day of education, collaboration, and the celebration of knowledge! Together, let\'s light up the path to a brighter future through the power of learning.',
   details: [
     { label: 'Speakers', value: 'Kerua Zoshua' },
