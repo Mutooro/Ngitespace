@@ -407,24 +407,19 @@ const serviceGroups = [
 
 const trainingHighlights = [
   {
-    src: '/assets/img/10122026/IMG_6345_group_01.webp',
-    alt: 'Farmer group meeting for coffee and cocoa producers',
-    caption: 'Farmer group meeting'
-  },
-  {
     src: '/assets/img/10122026/IMG_6347_training_01.webp',
-    alt: 'Hands-on training for coffee and cocoa farmers',
-    caption: 'Hands-on value chain training'
+    alt: 'Barista skills trainees in a hands-on coffee training session',
+    caption: 'Barista skills trainees'
   },
   {
     src: '/assets/img/10122026/training_02.webp',
-    alt: 'Coffee value chain training session',
-    caption: 'Coffee processing training'
+    alt: 'Barista skills trainees practicing coffee preparation',
+    caption: 'Barista skills trainees'
   },
   {
     src: '/assets/img/10122026/training_03.webp',
-    alt: 'Sustainable farming training with farmers',
-    caption: 'Sustainable farming training'
+    alt: 'Barista skills trainees in a Ngite Space training session',
+    caption: 'Barista skills trainees'
   }
 ]
 
@@ -490,16 +485,16 @@ const news = [
 
 .training-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  max-width: 1200px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1320px;
   margin: 0 auto;
 }
 
 .training-item {
   position: relative;
   margin: 0;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   border-radius: 4px;
   overflow: hidden;
   background: var(--forest);
@@ -535,24 +530,32 @@ const news = [
   background: linear-gradient(to top, rgba(26, 61, 43, 0.92) 0%, rgba(26, 61, 43, 0) 100%);
   color: #fff;
   font-family: var(--heading-font);
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   font-weight: 600;
   line-height: 1.3;
 }
 
 @media (max-width: 1024px) {
+  .training-section {
+    padding: 60px 32px;
+  }
+
   .training-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
+  }
+
+  .training-item {
+    aspect-ratio: 16 / 10;
+  }
+
+  .training-item figcaption {
+    font-size: 1.1rem;
   }
 }
 
 @media (max-width: 768px) {
   .training-section {
     padding: 60px 24px;
-  }
-
-  .training-grid {
-    grid-template-columns: 1fr;
   }
 
   .training-item figcaption {
