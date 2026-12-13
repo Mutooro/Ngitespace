@@ -61,7 +61,7 @@
 import { ref } from 'vue'
 
 const isOpen = ref(false)
-const whatsappUrl = 'https://wa.me/256779642488'
+const whatsappUrl = 'https://wa.me/256763965806?text=' + encodeURIComponent('Hi Ngite Space! I have a question.')
 
 const togglePopup = () => {
   isOpen.value = !isOpen.value

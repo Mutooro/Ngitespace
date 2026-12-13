@@ -111,7 +111,7 @@
               <i class="fas fa-phone" aria-hidden="true"></i>
               <div><a href="tel:+256763965806">+256 763 965 806</a></div>
               <div><a href="tel:+256393002153">+256 393 002 153</a></div>
-              <!-- <div><a href="https://wa.me/256779642488" target="_blank" rel="noopener">WhatsApp: +256 779 642 488</a></div> -->
+              <div><a href="https://wa.me/256763965806" target="_blank" rel="noopener">WhatsApp: +256 763 965 806</a></div>
             </li>
             <li>
               <i class="fas fa-envelope" aria-hidden="true"></i>
@@ -133,7 +133,7 @@
           <div class="sidebar-social">
             <a href="https://instagram.com/ngite_space" target="_blank" rel="noopener" aria-label="Ngite Space on Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
             <a href="https://x.com/ngitespace" target="_blank" rel="noopener" aria-label="Ngite Space on X"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-            <a href="https://wa.me/256779642488" target="_blank" rel="noopener" aria-label="Chat with Ngite Space on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://wa.me/256763965806" target="_blank" rel="noopener" aria-label="Chat with Ngite Space on WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
             <a href="https://www.linkedin.com/company/ngite-space-limited" target="_blank" rel="noopener" aria-label="Ngite Space on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
           </div>
         </div>
